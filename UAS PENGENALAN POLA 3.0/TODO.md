@@ -1,0 +1,1 @@
+- [x] Improve HTML display in app.py by adding inline CSS for better styling, layout, and user experience
